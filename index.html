@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>to-do-app</title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>My To-Do Website</h1>
+            <p id="demo"></p>
+        </header>
+        <main>
+            <aside>
+                <h1>Menu</h1>
+                <nav class="nav-links">
+                    <a href="#">To do</a>
+                    <a href="#">In progress</a>
+                    <a href="#">Done</a>
+                    <a href="#">Trash</a>
+                </nav>
+            </aside>
+            <section>
+                <a href="#">new +</a>
+                <img src="download.jpg" alt="track your task today"><br>
+                <form id="todoForm" action="" method="post">
+                    <label for="task">Task:</label>
+                <input type="text" id="task" name="todedone" class="todo" placeholder="Task name" required> <br>
+                <label for="start">Start Date:</label>
+                <input type="date" class="todo" id="startdate" required><br>
+                <label for="end">Expiry Date:</label>
+                <input type="date" id="enddate"class="todo" required><br>
+                <button class="submit">Submit</button>
+                </form>
+                <h3>Tasks:</h3>
+                <ul id="taskList"></ul>
+            </section>
+        </main>
+        <footer>Footer: Built with HTML, CSS, and JavaScript </footer>
+    </div>
+ <script src="script.js">
+ </script>
+</body>
+</html>
